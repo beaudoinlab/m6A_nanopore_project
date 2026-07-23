@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="345.6pt" viewBox="0 0 460.8 345.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-07-23T17:11:03.804907</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 345.6 
+L 460.8 345.6 
+L 460.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 342.6048 174.528 
+C 342.6048 161.710827 340.289798 148.998401 335.771484 137.004038 
+C 331.253169 125.009675 324.605392 113.929419 316.148877 104.297842 
+C 307.692361 94.666266 297.565328 86.640793 286.256359 80.608618 
+C 274.94739 74.576443 262.641327 70.636159 249.931883 68.977866 
+C 237.222438 67.319574 224.317343 67.970378 211.839211 70.898879 
+C 199.361078 73.827381 187.513859 78.985715 176.869127 86.125015 
+C 166.224395 93.264315 156.956136 102.267891 149.511501 112.701362 
+C 142.066866 123.134834 136.567535 134.827668 133.278826 147.215739 
+C 129.990118 159.603811 128.965784 172.48464 130.255244 185.236785 
+C 131.544704 197.98893 135.126883 210.403962 140.828956 221.882911 
+C 146.53103 233.36186 154.259799 243.717107 163.642387 252.449058 
+C 173.024975 261.181009 183.908025 268.146943 195.76648 273.010785 
+C 207.624934 277.874627 220.264972 280.55688 233.076766 280.928137 
+C 245.888561 281.299393 258.662709 279.353586 270.782915 275.184591 
+C 282.903121 271.015595 294.171284 264.691553 304.043767 256.51757 
+C 313.91625 248.343587 322.23169 238.453265 328.588905 227.323767 
+L 236.16 174.528 
+z
+" style="fill: #db5f57"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 328.588905 227.323767 
+C 332.776995 219.991728 336.077813 212.187327 338.421689 204.075291 
+C 340.765565 195.963254 342.135891 187.60106 342.503743 179.16521 
+L 236.16 174.528 
+z
+" style="fill: #57db5f"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 342.503743 179.16521 
+C 342.537424 178.392824 342.562688 177.620094 342.579533 176.847157 
+C 342.596377 176.074221 342.6048 175.301124 342.6048 174.528004 
+L 236.16 174.528 
+z
+" style="fill: #5f57db"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end" x="122.990709" y="147.795763" transform="rotate(-0 122.990709 147.795763)">1</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="174.431296" y="160.900019" transform="rotate(-0 174.431296 160.900019)">91.74%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="348.647858" y="210.34127" transform="rotate(-0 348.647858 210.34127)">2</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="297.517013" y="195.015749" transform="rotate(-0 297.517013 195.015749)">7.57%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="353.221486" y="180.390323" transform="rotate(-0 353.221486 180.390323)">2+</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="300.01172" y="178.678869" transform="rotate(-0 300.01172 178.678869)">0.69%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="236.16" y="35.472" transform="rotate(-0 236.16 35.472)">num m6A sites proportion in 2hpf_only gene_ids at 2hpf, Num gene_ids = 1586</text>
+   </g>
+  </g>
+ </g>
+</svg>

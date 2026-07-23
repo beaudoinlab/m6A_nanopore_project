@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="345.6pt" viewBox="0 0 460.8 345.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-07-23T17:04:17.562178</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 345.6 
+L 460.8 345.6 
+L 460.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 342.6048 174.528 
+C 342.6048 156.3797 337.96351 138.529367 329.123611 122.679542 
+C 320.283711 106.829717 307.535476 93.500859 292.094816 83.964256 
+C 276.654156 74.427653 259.028094 68.996457 240.897779 68.18869 
+C 222.767465 67.380922 204.728242 71.223107 188.500667 79.348783 
+L 236.16 174.528 
+z
+" style="fill: #ff8c00"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 188.500667 79.348783 
+C 171.554989 87.834035 157.178882 100.692818 146.863812 116.591084 
+C 136.548742 132.489349 130.664201 150.857608 129.82069 169.790226 
+C 128.977178 188.722843 133.204909 207.541638 142.065274 224.294233 
+C 150.925639 241.046829 164.101251 255.133134 180.225192 265.09175 
+C 196.349134 275.050365 214.843833 280.524566 233.790536 280.946425 
+C 252.737239 281.368283 271.45726 276.722689 288.008471 267.491603 
+C 304.559682 258.260518 318.349204 244.774606 327.94643 228.432979 
+C 337.543655 212.091352 342.604804 193.479379 342.6048 174.52798 
+L 236.16 174.528 
+z
+" style="fill: #4682b4"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="297.688298" y="78.219131" transform="rotate(-0 297.688298 78.219131)">m6A+ ratio</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="269.72089" y="122.949128" transform="rotate(-0 269.72089 122.949128)">32.39%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end" x="174.631712" y="277.459375" transform="rotate(-0 174.631712 277.459375)">m6A- ratio</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="202.599115" y="231.625625" transform="rotate(-0 202.599115 231.625625)">67.61%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="236.16" y="35.472" transform="rotate(-0 236.16 35.472)">m6A plus proportion in MZ decreasing subclass isoform_ids at 6hpf, Num isoform_ids = 483</text>
+   </g>
+  </g>
+ </g>
+</svg>

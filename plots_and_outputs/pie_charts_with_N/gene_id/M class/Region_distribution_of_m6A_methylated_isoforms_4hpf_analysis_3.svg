@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="345.6pt" viewBox="0 0 460.8 345.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-07-23T17:12:56.101543</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 345.6 
+L 460.8 345.6 
+L 460.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 342.6048 174.528 
+C 342.6048 156.845062 338.198484 139.437695 329.785406 123.884354 
+C 321.372327 108.331014 309.214705 95.116465 294.414962 85.438972 
+C 279.615218 75.761479 262.634631 69.922667 245.012957 68.451987 
+C 227.391283 66.981306 209.677754 69.924595 193.478588 77.014962 
+L 236.16 174.528 
+z
+" style="fill: #66c2a5"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 193.478588 77.014962 
+C 178.24285 83.683638 164.77995 93.831143 154.17308 106.641032 
+C 143.566211 119.450921 136.10768 134.570176 132.397584 150.782336 
+C 128.687489 166.994496 128.828072 183.852781 132.808023 200.000813 
+C 136.787973 216.148845 144.497611 231.141611 155.316637 243.772827 
+C 166.135662 256.404044 179.765921 266.325616 195.110754 272.739277 
+C 210.455587 279.152937 227.092116 281.881937 243.681805 280.706707 
+C 260.271494 279.531477 276.357158 274.484405 290.644583 265.971565 
+C 304.932008 257.458726 317.027456 245.714719 325.957754 231.684441 
+L 236.16 174.528 
+z
+" style="fill: #fc8d62"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 325.957754 231.684441 
+C 330.464808 224.603467 334.118531 217.014178 336.842715 209.074873 
+C 339.566898 201.135569 341.342467 192.901835 342.132387 184.545415 
+L 236.16 174.528 
+z
+" style="fill: #8da0cb"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 342.132387 184.545415 
+C 342.289748 182.880724 342.407862 181.212556 342.48663 179.5423 
+C 342.565398 177.872044 342.604799 176.200163 342.6048 174.528051 
+L 236.16 174.528 
+z
+" style="fill: #e78ac3"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="300.240458" y="79.841319" transform="rotate(-0 300.240458 79.841319)">CDS</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="271.112977" y="123.833958" transform="rotate(-0 271.112977 123.833958)">31.57%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end" x="147.232301" y="254.00856" transform="rotate(-0 147.232301 254.00856)">UTR3</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="187.653982" y="218.834271" transform="rotate(-0 187.653982 218.834271)">59.41%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="346.910986" y="215.84081" transform="rotate(-0 346.910986 215.84081)">UTR3 &amp; CDS</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="296.569629" y="198.015499" transform="rotate(-0 296.569629 198.015499)">7.52%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="353.119293" y="183.35498" transform="rotate(-0 353.119293 183.35498)">Other</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="299.955978" y="180.295955" transform="rotate(-0 299.955978 180.295955)">1.50%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="236.16" y="35.472" transform="rotate(-0 236.16 35.472)">Region distribution of m6A methylated isoforms in M class gene_ids at 4hpf, Num gene_ids = 824</text>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1415.651729pt" height="476.605973pt" viewBox="0 0 1415.651729 476.605973" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-07-23T16:57:32.916365</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 476.605973 
+L 1415.651729 476.605973 
+L 1415.651729 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 397.531409 257.09133 
+C 397.531409 225.93425 388.958369 195.369716 372.754699 168.7576 
+C 356.551029 142.145483 333.333053 120.498005 305.653055 106.19481 
+L 227.679695 257.09133 
+z
+" style="fill: #db5f57"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 305.653055 106.19481 
+C 299.044015 102.779694 292.217743 99.802463 285.21835 97.282357 
+C 278.218958 94.762251 271.061555 92.704709 263.792394 91.123027 
+L 227.679695 257.09133 
+z
+" style="fill: #91db57"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 263.792394 91.123027 
+C 236.224465 85.124578 207.591507 86.088285 180.489292 93.926779 
+C 153.387076 101.765274 128.660124 116.234305 108.550101 136.022156 
+C 88.440079 155.810008 73.573625 180.300079 65.298486 207.272178 
+C 57.023347 234.244278 55.59738 262.857939 61.149859 290.519141 
+C 66.702337 318.180342 79.060244 344.027144 97.103249 365.716358 
+C 115.146255 387.405573 138.31213 404.261352 164.500729 414.755604 
+C 190.689329 425.249856 219.084602 429.055574 247.112324 425.827745 
+C 275.140045 422.599916 301.926857 412.43912 325.04435 396.266503 
+L 227.679695 257.09133 
+z
+" style="fill: #57d3db"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 325.04435 396.266503 
+C 347.426939 380.608013 365.705329 359.778708 378.32357 335.551687 
+C 390.941812 311.324665 397.531404 284.407445 397.531409 257.091358 
+L 227.679695 257.09133 
+z
+" style="fill: #a157db"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start" x="387.262199" y="163.787352" transform="rotate(-0 387.262199 163.787352)">maternal</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle" x="314.724697" y="207.954217" transform="rotate(-0 314.724697 207.954217)">17.4%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start" x="290.972216" y="85.164585" transform="rotate(-0 290.972216 85.164585)">mir430</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle" x="262.202888" y="165.069071" transform="rotate(-0 262.202888 165.069071)">4.2%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: end" x="44.496875" y="297.725047" transform="rotate(-0 44.496875 297.725047)">other</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle" x="127.761793" y="281.011142" transform="rotate(-0 127.761793 281.011142)">63.1%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start" x="393.387958" y="347.260847" transform="rotate(-0 393.387958 347.260847)">zygotic</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle" x="318.06602" y="308.030669" transform="rotate(-0 318.06602 308.030669)">15.3%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'" transform="translate(96.286726 20.877188)">Proportion of Decay methods</text>
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'" transform="translate(52.970007 41.03325)"> in Unmethylated transcripts N = 1459</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 873.043279 257.09133 
+C 873.043279 220.320619 861.1027 184.52575 839.027028 155.11912 
+C 816.951356 125.712489 785.912306 104.254917 750.603164 93.990916 
+L 703.191565 257.09133 
+z
+" style="fill: #db5f57"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 750.603164 93.990916 
+C 739.110261 90.650048 727.296359 88.533293 715.358471 87.67595 
+C 703.420583 86.818606 691.425441 87.225467 679.573084 88.889748 
+L 703.191565 257.09133 
+z
+" style="fill: #91db57"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 679.573084 88.889748 
+C 638.052344 94.719996 600.12599 115.72282 573.152982 147.822984 
+C 546.179974 179.923147 532.025498 220.900919 533.435989 262.805264 
+C 534.846479 304.70961 551.724401 344.642838 580.794881 374.856591 
+C 609.865361 405.070343 649.118174 423.475334 690.936981 426.500391 
+L 703.191565 257.09133 
+z
+" style="fill: #57d3db"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 690.936981 426.500391 
+C 714.213238 428.184132 737.588679 425.052821 759.601151 417.302327 
+C 781.613623 409.551832 801.794386 397.347195 818.881115 381.451826 
+C 835.967845 365.556456 849.596691 346.308835 858.915157 324.912918 
+C 868.233624 303.517 873.04328 280.428398 873.043279 257.091322 
+L 703.191565 257.09133 
+z
+" style="fill: #a157db"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4"/>
+   <g id="text_10">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start" x="852.610575" y="148.785023" transform="rotate(-0 852.610575 148.785023)">maternal</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle" x="784.692843" y="199.771129" transform="rotate(-0 784.692843 199.771129)">20.5%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start" x="716.575161" y="74.597536" transform="rotate(-0 716.575161 74.597536)">mir430</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle" x="710.491708" y="159.305227" transform="rotate(-0 710.491708 159.305227)">6.7%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: end" x="516.460431" y="267.239783" transform="rotate(-0 516.460431 267.239783)">other</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle" x="601.338219" y="264.382816" transform="rotate(-0 601.338219 264.382816)">46.6%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start" x="830.45007" y="397.751" transform="rotate(-0 830.45007 397.751)">zygotic</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle" x="772.605295" y="335.570752" transform="rotate(-0 772.605295 335.570752)">26.1%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'" transform="translate(571.798596 20.877188)">Proportion of Decay methods</text>
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'" transform="translate(541.773753 41.03325)"> in Methylated transcripts N = 6069</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_10">
+    <path d="M 1348.55515 257.09133 
+C 1348.55515 230.359257 1342.244318 204.00095 1330.137679 180.167506 
+C 1318.031041 156.334062 1300.467145 135.691958 1278.879377 119.92579 
+L 1178.703436 257.09133 
+z
+" style="fill: #db5f57"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 1278.879377 119.92579 
+C 1272.09015 114.967422 1264.942149 110.519955 1257.494334 106.620074 
+C 1250.04652 102.720192 1242.319426 99.37865 1234.37679 96.623008 
+L 1178.703436 257.09133 
+z
+" style="fill: #91db57"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 1234.37679 96.623008 
+C 1212.134801 88.906306 1188.529445 85.897557 1165.062896 87.788228 
+C 1141.596346 89.678898 1118.77717 96.428014 1098.057508 107.606083 
+C 1077.337847 118.784151 1059.166737 134.14892 1044.700532 152.722625 
+C 1030.234327 171.296329 1019.786539 192.676439 1014.022032 215.50239 
+C 1008.257524 238.328341 1007.301227 262.105449 1011.213996 285.320613 
+C 1015.126764 308.535777 1023.823801 330.685876 1036.751654 350.361349 
+C 1049.679506 370.036821 1066.558001 386.811259 1086.313045 399.617189 
+C 1106.068088 412.423119 1128.271548 420.983011 1151.510465 424.75214 
+L 1178.703436 257.09133 
+z
+" style="fill: #57d3db"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 1151.510465 424.75214 
+C 1175.797788 428.69131 1200.65352 427.306458 1224.352935 420.693678 
+C 1248.05235 414.080897 1270.034303 402.396762 1288.773477 386.452031 
+C 1307.512651 370.507299 1322.565349 350.679501 1332.887071 328.34448 
+C 1343.208793 306.009459 1348.555146 281.696051 1348.55515 257.091354 
+L 1178.703436 257.09133 
+z
+" style="fill: #a157db"/>
+   </g>
+   <g id="matplotlib.axis_5"/>
+   <g id="matplotlib.axis_6"/>
+   <g id="text_19">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start" x="1345.281104" y="176.338249" transform="rotate(-0 1345.281104 176.338249)">maternal</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle" x="1269.563982" y="214.800161" transform="rotate(-0 1269.563982 214.800161)">15.0%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start" x="1265.373424" y="95.436073" transform="rotate(-0 1265.373424 95.436073)">mir430</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle" x="1225.977975" y="170.671701" transform="rotate(-0 1225.977975 170.671701)">4.7%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: end" x="997.553891" y="215.206621" transform="rotate(-0 997.553891 215.206621)">other</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle" x="1079.894593" y="236.001091" transform="rotate(-0 1079.894593 236.001091)">52.8%</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start" x="1299.780481" y="403.251226" transform="rotate(-0 1299.780481 403.251226)">zygotic</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle" x="1244.745461" y="338.570875" transform="rotate(-0 1244.745461 338.570875)">27.6%</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'" transform="translate(1047.310467 20.877188)">Proportion of Decay methods</text>
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'" transform="translate(1023.215779 41.03325)"> in Ambiguous transcripts N = 127</text>
+   </g>
+  </g>
+ </g>
+</svg>

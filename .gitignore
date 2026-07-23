@@ -1,0 +1,10 @@
+additional_datasets/
+filtered_data_tables/
+m6A_basecaller_outputs/
+supplemental/
+*__pycache__*
+cevbio/*
+!cevbio/__init__.py
+!cevbio/genome.py
+!cevbio/utils.py
+plots_and_outputs/pa_filtered/

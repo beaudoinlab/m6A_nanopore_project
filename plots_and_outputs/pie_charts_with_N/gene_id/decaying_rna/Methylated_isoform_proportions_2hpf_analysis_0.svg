@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="345.6pt" viewBox="0 0 460.8 345.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-07-23T17:12:05.246648</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 345.6 
+L 460.8 345.6 
+L 460.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 342.6048 174.528 
+C 342.6048 162.602842 340.600812 150.762025 336.676689 139.501001 
+C 332.752566 128.239978 326.963815 117.718035 319.552652 108.375442 
+C 312.14149 99.032848 303.212747 91.001753 293.140029 84.618202 
+C 283.06731 78.234651 271.993093 73.588938 260.380755 70.875453 
+C 248.768418 68.161969 236.782215 67.419094 224.923683 68.677914 
+C 213.065152 69.936734 201.502031 73.179443 190.718155 78.270355 
+C 179.934278 83.361268 170.082183 90.228374 161.574109 98.584334 
+C 153.066036 106.940295 146.02233 116.666914 140.73772 127.357204 
+C 135.453111 138.047493 132.002349 149.550239 130.529823 161.384134 
+C 129.057298 173.218028 129.583838 185.215681 132.087412 196.875077 
+C 134.590986 208.534472 139.03618 219.690689 145.236996 229.876919 
+C 151.437812 240.063148 159.306538 249.135307 168.513926 256.71379 
+C 177.721313 264.292273 188.137124 270.269883 199.325529 274.3965 
+C 210.513935 278.523116 222.316677 280.740369 234.239894 280.955481 
+C 246.163112 281.170593 258.038152 279.380522 269.368128 275.660169 
+C 280.698104 271.939817 291.322756 266.341807 300.797516 259.100377 
+L 236.16 174.528 
+z
+" style="fill: #ffa500"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 300.797516 259.100377 
+C 312.510256 250.148489 322.236615 238.860235 329.358627 225.952813 
+C 336.480639 213.045392 340.844208 198.798076 342.172095 184.11607 
+L 236.16 174.528 
+z
+" style="fill: #6495ed"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 342.172095 184.11607 
+C 342.316239 182.522325 342.424424 180.925532 342.496569 179.326908 
+C 342.568714 177.728285 342.6048 176.128238 342.6048 174.527987 
+L 236.16 174.528 
+z
+" style="fill: #ff6347"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end" x="131.195492" y="125.951374" transform="rotate(-0 131.195492 125.951374)">Methylated</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="178.906632" y="148.984897" transform="rotate(-0 178.906632 148.984897)">85.39%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="338.678489" y="234.406545" transform="rotate(-0 338.678489 234.406545)">Un-methylated</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="292.079176" y="208.142263" transform="rotate(-0 292.079176 208.142263)">13.18%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="353.130226" y="183.118049" transform="rotate(-0 353.130226 183.118049)">Ambiguous</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="299.961941" y="180.16672" transform="rotate(-0 299.961941 180.16672)">1.44%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="236.16" y="35.472" transform="rotate(-0 236.16 35.472)">Methylation proportion in decaying_rna gene_ids at 2hpf, Num gene_ids = 3483</text>
+   </g>
+  </g>
+ </g>
+</svg>

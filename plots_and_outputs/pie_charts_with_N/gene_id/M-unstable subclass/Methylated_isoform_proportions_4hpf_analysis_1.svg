@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="345.6pt" viewBox="0 0 460.8 345.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-07-23T17:16:07.129532</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 345.6 
+L 460.8 345.6 
+L 460.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 342.6048 174.528 
+C 342.6048 156.018158 337.776745 137.8245 328.599123 121.750126 
+C 319.421501 105.675752 306.207857 92.269824 290.267739 82.86095 
+C 274.327622 73.452076 256.205608 68.3617 237.697698 68.094307 
+C 219.189787 67.826915 200.928282 72.391641 184.723006 81.336096 
+L 236.16 174.528 
+z
+" style="fill: #ff8c00"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 184.723006 81.336096 
+C 168.28956 90.406487 154.544033 103.664331 144.886172 119.759543 
+C 135.228312 135.854755 129.997466 154.221797 129.726307 172.990297 
+C 129.455149 191.758797 134.153206 210.269287 143.342061 226.636787 
+C 152.530916 243.004287 165.8877 256.653693 182.052252 266.195045 
+C 198.216804 275.736396 216.621149 280.834439 235.391119 280.970023 
+C 254.161088 281.105607 272.63716 276.27397 288.937861 266.96713 
+C 305.238562 257.660291 318.791135 244.205264 328.215479 227.972216 
+C 337.639824 211.739168 342.604796 193.298479 342.6048 174.52802 
+L 236.16 174.528 
+z
+" style="fill: #4682b4"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="295.678513" y="77.005495" transform="rotate(-0 295.678513 77.005495)">m6A+ ratio</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="268.624643" y="122.287145" transform="rotate(-0 268.624643 122.287145)">33.03%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end" x="176.641477" y="278.672999" transform="rotate(-0 176.641477 278.672999)">m6A- ratio</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="203.695351" y="232.287602" transform="rotate(-0 203.695351 232.287602)">66.97%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="236.16" y="35.472" transform="rotate(-0 236.16 35.472)">m6A plus proportion in M-unstable subclass gene_ids at 4hpf, Num gene_ids = 295</text>
+   </g>
+  </g>
+ </g>
+</svg>
