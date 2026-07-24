@@ -4,6 +4,8 @@ This repository contains the analysis, plots and outputs, accompanying the manus
 
 ## Overview
 
+!['Graphical Abstract'](graphical_abstract.png)
+
 The maternal-to-zygotic transition (MZT) depends on the precise and timely regulation of maternal mRNAs, with N6-methyladenosine (m6A) acting as a central regulator of this process. Here we apply nanopore direct RNA sequencing across the zebrafish MZT to simultaneously resolve m6A status at single-nucleotide resolution, poly(A) tail length, and isoform identity on each native mRNA molecule.
 
 The nanopore direct RNA sequencing files were initially processed by [m6ABasecaller](https://github.com/novoalab/m6ABasecaller) to obtain the per-read and per-position tables containing data on methylated positions on the read, poly(A) tail length, and gene and isoform identity. These tables were then used as the background data for the analysis presented in this repository.
