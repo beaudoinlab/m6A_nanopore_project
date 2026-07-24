@@ -6,7 +6,7 @@ This repository contains the analysis, plots and outputs, accompanying the manus
 
 The maternal-to-zygotic transition (MZT) depends on the precise and timely regulation of maternal mRNAs, with N6-methyladenosine (m6A) acting as a central regulator of this process. Here we apply nanopore direct RNA sequencing across the zebrafish MZT to simultaneously resolve m6A status at single-nucleotide resolution, poly(A) tail length, and isoform identity on each native mRNA molecule.
 
-The nanopore direct RNA sequencing files were initially processed by [m6ABasecaller](https://github.com/novoalab/m6ABasecaller) to obtain the per-read and per-position tables containing data on methylated positions on the read, pA tail length etc. These tables were then used as the background data for the analysis presented in this repository.
+The nanopore direct RNA sequencing files were initially processed by [m6ABasecaller](https://github.com/novoalab/m6ABasecaller) to obtain the per-read and per-position tables containing data on methylated positions on the read, poly(A) tail length, and gene and isoform identity. These tables were then used as the background data for the analysis presented in this repository.
 
 Additionally, this repository acts as an analytical framework for nanopore direct RNA sequencing that is transferable to any system where modification, isoform, and tail length must be read together on the same RNA molecule. 
 
@@ -18,7 +18,8 @@ This repository contains all Python, R scripts and Jupyter notebooks used to/for
 - Map genome coordinates onto the transcript and vice-versa
 - Generate plots and supplementary tables present in the manuscript
 
-This repository **does not contain the raw sequencing data**, which are available through GEO.
+This repository **does not contain the raw sequencing data**, which are available through ENA (see manuscript for more details).
+The large processed datasets (per-read and per-position datasets) are available through GEO (see manuscript for more details).
 
 # Repository structure
 
@@ -43,7 +44,7 @@ This repository **does not contain the raw sequencing data**, which are availabl
 ├── plots_and_outputs/
 │   ├── 
 │   .
-|   .   #{All plots and tables}
+|   .   #{All plots and a few minor tables}
 |   .
 |   .__ 
 |
