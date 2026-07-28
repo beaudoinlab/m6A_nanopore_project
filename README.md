@@ -78,7 +78,7 @@ The large processed datasets (per-read and per-position datasets) are available 
 
 # Data
 
-The preprocessed data and the supplementary datasets can be found in [here](https://wikipedia.org/wiki/Lorem_ipsum)
+The preprocessed data and the supplementary datasets can be found in the GEO database (Accession code: [GSE341570](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE341570))
 
 # Citations
 
