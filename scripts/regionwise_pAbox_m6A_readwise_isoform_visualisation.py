@@ -217,61 +217,125 @@ def region_mapper_pr(x):
     return 'None' #'m6A-'
 
 
-def read_grapher(r):
+# ---- Coordinate conventions: set these once, used by every function below ----
+# Exons are assumed 0-based half-open [start, end).
+ALN_START_ONE_BASED = True   # True if start_aln is 1-based (e.g. SAM POS)
+M6A_ONE_BASED       = True   # True if pos_m6A_sites are 1-based
+# end_aln: the last aligned base is end_aln - 1 whether end_aln is 1-based inclusive
+# or 0-based exclusive, so it needs no flag.
 
-    x = r['isoform_id']
 
-    pos = deepcopy(r['pos_m6A_sites']) #m6a modification on genome
-    #print(pos)
-    pos = [i-1 for i in pos]# for j in i]
-    gstart,gend = r['start_aln'],r['end_aln']
-    #shift =   -1
-    #pos+= shift
+def _locate(pos, exons, strand):
+    """Classify a 0-based genomic base: 'none' (exonic), 'internal_misalign' (intronic),
+    'long_utr5' or 'long_utr3' (outside the annotated transcript, in transcript orientation)."""
+    if pos < exons[0][0]:
+        return 'long_utr5' if strand == '+' else 'long_utr3'
+    if pos >= exons[-1][1]:
+        return 'long_utr3' if strand == '+' else 'long_utr5'
+    if any(s <= pos < e for s, e in exons):
+        return 'none'
+    return 'internal_misalign'
 
-    
-    temp = cb.genome.CoordMapper(r['exons'],r['strand'])
-    
-    if temp.coords_genome2transcript_0based(r['exons']) != r['exons_on_transcript']:
-        print(temp.coords_genome2transcript_0based(r['exons']))
-        print('\n\n')
-        print(r['exons_on_transcript'])
-        raise ValueError('Something wrong with the mapping')
+
+def _read_end_bases(r, strand):
+    """0-based genomic positions of the read's 5' and 3' terminal aligned bases."""
+    first = r['start_aln'] - 1 if ALN_START_ONE_BASED else r['start_aln']
+    last = r['end_aln'] - 1
+    return (first, last) if strand == '+' else (last, first)
+
+
+def _m6a_positions(r):
+    return [p - 1 for p in r['pos_m6A_sites']] if M6A_ONE_BASED else list(r['pos_m6A_sites'])
+
+
+def _check_mapper(r, strand):
+    mapper = cb.genome.CoordMapper(r['exons'], strand)
+    mapped = [tuple(e) for e in mapper.coords_genome2transcript_0based(r['exons'])]
+    expected = [tuple(e) for e in r['exons_on_transcript']]
+    if mapped != expected:
+        raise ValueError(
+            f"Coordinate mapping mismatch for read {r.get('read_id')}:\n"
+            f"  mapped:   {mapped}\n  expected: {expected}"
+        )
+    return mapper
+
+def _snap_to_splice_site(pos, exons, strand, which_end, mode='nearest'):
+    """
+    Move an intronic 0-based genomic base to an exon boundary next to that intron.
+
+    which_end: '5' or '3' (which end of the read this is, in transcript orientation)
+    mode:
+      'nearest' - the closer flanking boundary (ties go inward, toward the read body)
+      'inward'  - always the boundary inside the read, so the read only ever gets shorter
+    """
+    for (s0, e0), (s1, e1) in zip(exons, exons[1:]):
+        if e0 <= pos < s1:
+            left, right = e0 - 1, s1      # last base of upstream exon, first base of downstream exon
+            break
+    else:
+        raise ValueError(f"Position {pos} is not intronic")
+
+    # Inward = genomically rightward for a + strand 5' end or a - strand 3' end
+    inward = right if (strand == '+') == (which_end == '5') else left
+
+    if mode == 'inward':
+        return inward
+    d_left, d_right = pos - left, right - pos
+    if d_left == d_right:
+        return inward
+    return left if d_left < d_right else right
+
+
+def read_grapher(r, snap_mode='nearest'):
+
+    NONE_RESULT = [None] * 9
+    strand = r['strand']
+    exons = sorted(tuple(e) for e in r['exons'])
+    tx_len = sum(e - s for s, e in exons)
+
+    mapper = _check_mapper(r, strand)
+
+    # m6A sites: every site must be exonic, otherwise the read is rejected
     tpos = []
-    for ploc in pos:
-        mapflag = False
+    for site in _m6a_positions(r):
+        if _locate(site, exons, strand) != 'none':
+            return NONE_RESULT
+        tpos.append(mapper.coord_genome2transcript_0based(site))
 
-        for y in r['exons']:        
-            if ploc >= min(y) and ploc <max(y): 
-                mapflag = True
-        if not mapflag:
-        
-            #print('m6a mismatch')
-            return [None]*10
-        
-        tpos.append( temp.coord_genome2transcript_0based(ploc) )#- (len(r['seq']) - r['read_length'])) #position of m6a modification on transcript
+    five_base, three_base = _read_end_bases(r, strand)
 
-    for gpos in [gstart,gend]:
-        mapflag = False
+    # 5' end
+    loc5 = _locate(five_base, exons, strand)
+    if loc5 == 'none':
+        start = mapper.coord_genome2transcript_0based(five_base)
+    elif loc5 == 'long_utr5':
+        start = 0
+    elif loc5 == 'internal_misalign':
+        snapped = _snap_to_splice_site(five_base, exons, strand, '5', snap_mode)
+        start = mapper.coord_genome2transcript_0based(snapped)
+    else:                       # 5' end lies beyond the transcript's 3' end: no overlap
+        return NONE_RESULT
 
-        for y in r['exons']:        
-            if gpos >= min(y) and gpos <max(y): 
-                mapflag = True
-        if not mapflag:
-            #print('read alignment mismatch')
-            #print('Mismatch')
-            return [None]*10
-    
-    start = temp.coord_genome2transcript_0based(gstart) #- (len(r['seq']) - r['read_length'])
-    end = temp.coord_genome2transcript_0based(gend) #- (len(r['seq']) - r['read_length'])
+    # 3' end
+    loc3 = _locate(three_base, exons, strand)
+    if loc3 == 'none':
+        end = mapper.coord_genome2transcript_0based(three_base)
+    elif loc3 == 'long_utr3':
+        end = tx_len - 1
+    elif loc3 == 'internal_misalign':
+        snapped = _snap_to_splice_site(three_base, exons, strand, '3', snap_mode)
+        end = mapper.coord_genome2transcript_0based(snapped)
+    else:                       # 3' end lies before the transcript's 5' end: no overlap
+        return NONE_RESULT
 
-    if start > end:
-        start,end = end,start
+    if start > end:             # e.g. both ends in the same intron and snapped apart
+        return NONE_RESULT
+
+    return [r['isoform_id'], tpos, r['read_length'], start, end, r['tailfindr'],
+            r['utr5_exons_on_transcript'], r['cds_exons_on_transcript'],
+            r['utr3_exons_on_transcript'],r['region']]
 
 
-    #pair = [pairloc - (len(r['seq']) - r['read_length'])  for pairloc in pair]
-    
-    return [x,tpos,r['read_length'],start,end,r['tailfindr'],r['utr5_exons_on_transcript'],
-            r['cds_exons_on_transcript'],r['utr3_exons_on_transcript'],r['region']]
 
 def read_plotter(iso,prdf,plot_pa_tail = False, m6aposcolor = 'red', m6a_read_color = 'silver', nonm6a_read_color = 'gainsboro',
                 utr5splice_color = 'blue', cdssplice_color = 'green', utr3splice_color = 'purple', start_codon_color = 'brown',
